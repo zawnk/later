@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/alecthomas/kong v1.17.0
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/mergestat/timediff v0.0.4
 	github.com/olebedev/when v1.1.0
 	gopkg.in/yaml.v3 v3.0.1
